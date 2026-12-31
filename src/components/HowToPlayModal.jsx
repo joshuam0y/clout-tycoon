@@ -25,6 +25,9 @@ const PAGES = [
           <strong>Gems</strong> and <strong>Premium Shop 💎 upgrades</strong> stick around across prestiges
           (everything else in a run resets when you prestige).
         </p>
+        <p>
+          Made by <a href="https://joshuamoy.com/" target="_blank" rel="noopener noreferrer" style={{ color: "#7df9ff" }}>Joshua Moy</a>
+        </p>
       </>
     )
   },
